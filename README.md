@@ -1,3 +1,5 @@
+> Maintained copy of the archived upstream contributor-assistant/github-action at v2.6.1, with the Node 24 runtime (only change: `using: "node24"`). Apache-2.0, see LICENSE.
+
 ![build](https://github.com/cla-assistant/github-action/workflows/build/badge.svg)
 
 # Handling CLAs and DCOs via GitHub Action
